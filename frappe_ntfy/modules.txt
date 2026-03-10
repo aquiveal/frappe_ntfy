@@ -1,1 +1,1 @@
-Frappe Ntfy
+ntfy

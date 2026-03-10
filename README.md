@@ -1,6 +1,10 @@
 ### Frappe Ntfy
 
-Frappe app to use ntfy for notifications.
+Simple, Private Push Notifications for Frappe & ERPNext
+
+Frappe Ntfy extends the core Frappe Notification system to support ntfy.sh, an HTTP-based pub-sub notification service.
+
+While Frappe comes with Email, Slack, and SMS channels out of the box, setting up real-time push notifications usually requires complex Firebase (FCM) configurations. Frappe Ntfy solves this by adding a dedicated "Ntfy" channel to the standard Notification DocType.
 
 ### Installation
 

@@ -166,13 +166,17 @@ app_license = "mit"
 
 # before_tests = "frappe_ntfy.install.before_tests"
 
-# Extend DocType Class
+# Override DocType Class
 # ------------------------------
 #
 # Specify custom mixins to extend the standard doctype controller.
 # extend_doctype_class = {
 # 	"Task": "frappe_ntfy.custom.task.CustomTaskMixin"
 # }
+
+override_doctype_class = {
+	"Notification": "frappe_ntfy.custom.notification.NtfyNotification"
+}
 
 # Overriding Methods
 # ------------------------------
@@ -252,4 +256,9 @@ require_type_annotated_api_methods = True
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
+
+fixtures = [
+	{"dt": "Custom Field", "filters": [["module", "=", "Frappe Ntfy"]]},
+	{"dt": "Property Setter", "filters": [["module", "=", "Frappe Ntfy"]]}
+]
 
